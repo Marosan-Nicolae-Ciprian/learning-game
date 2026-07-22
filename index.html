@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Mission: Save the Network</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CMG-ANG1 / Learning Game</p>
+        <h1>Admin Mission: Save the Network</h1>
+        <p>
+          You are an IT technician. Your company network is unstable.
+          Solve tickets in English, choose the right technical action and save the system before time runs out.
+        </p>
+      </div>
+      <div class="status-card">
+        <span>Mission Status</span>
+        <strong id="missionStatus">Ready</strong>
+      </div>
+    </section>
+
+    <section class="hud">
+      <div><span>Network Points</span><strong id="score">0</strong></div>
+      <div><span>Energy</span><strong id="energy">5</strong></div>
+      <div><span>Time Left</span><strong id="timeLeft">8</strong></div>
+      <div><span>Tickets Solved</span><strong id="solved">0</strong></div>
+    </section>
+
+    <section class="game-layout">
+      <aside class="network-map">
+        <h2>Company Network</h2>
+        <div id="zones" class="zones"></div>
+      </aside>
+
+      <section class="ticket-panel">
+        <div class="ticket-header">
+          <div>
+            <p class="eyebrow">Current Ticket</p>
+            <h2 id="ticketTitle">Click “Start Game”</h2>
+          </div>
+          <span id="ticketZone" class="badge">Helpdesk</span>
+        </div>
+
+        <p id="ticketProblem" class="problem">
+          Start the simulation and solve IT incidents using technical English.
+        </p>
+
+        <div class="learning-box">
+          <h3>Learning Challenge</h3>
+          <p id="challengeText">You will practise IT vocabulary, modal auxiliaries and conditionals.</p>
+        </div>
+
+        <div id="choices" class="choices"></div>
+
+        <div class="controls">
+          <button id="startBtn">Start Game</button>
+          <button id="nextBtn" disabled>Next Ticket</button>
+          <button id="restartBtn">Restart</button>
+        </div>
+      </section>
+    </section>
+
+    <section class="terminal">
+      <div class="terminal-header">
+        <span></span><span></span><span></span>
+        <strong>admin@company-network:~$</strong>
+      </div>
+      <pre id="log">System ready. Waiting for technician...</pre>
+    </section>
+
+    <section class="rules">
+      <h2>How to win</h2>
+      <p>
+        Solve tickets by choosing the best answer in English.
+        Correct answers give Network Points. Wrong answers cost energy or time.
+        You win if you reach 12 Network Points before time or energy reaches zero.
+      </p>
+      <p>
+        Grammar focus: <strong>must</strong>, <strong>mustn’t</strong>, <strong>should</strong>, <strong>can</strong>,
+        and conditionals with <strong>if</strong>.
+      </p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

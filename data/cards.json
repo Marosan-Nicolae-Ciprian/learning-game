@@ -1,0 +1,16 @@
+[
+  {
+    "type": "Ticket",
+    "title": "Login Problem",
+    "zone": "Helpdesk",
+    "problem": "A user cannot log in to the company computer.",
+    "answer": "The admin should check the password."
+  },
+  {
+    "type": "Ticket",
+    "title": "Phishing Email",
+    "zone": "Security Office",
+    "problem": "A user received a suspicious email with a dangerous link.",
+    "answer": "The user mustn't click on the suspicious link."
+  }
+]
